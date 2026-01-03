@@ -1,256 +1,415 @@
-<!DOCTYPE html>
-<html lang="en" xmlns="http://www.w3.org/1999/html" xmlns="http://www.w3.org/1999/html">
+<html lang="en">
+
 <head>
-    <meta charset="UTF-8">
-    <title>iPhone 16 Product Page</title>
-    <link rel="stylesheet" href="./styles/style.css">
-    <script src="https://kit.fontawesome.com/89d0672089.js" crossorigin="anonymous"></script></head>
+  <meta charset="utf-8">
+  <title>iPhone 16 Product Page</title>
+  <link rel="stylesheet" href="./styles/style.css">
+  <script src="https://kit.fontawesome.com/89d0672089.js" crossorigin="anonymous"></script>
+</head>
+
 <body>
-    <header>
-        <nav>
-            <img src="./imgs/apple-logo.svg" alt="Apple Logo" class="logo">
-            <ul>
-                <li><a href="#">Store</a></li>
-                <li><a href="#">Mac</a></li>
-                <li><a href="#">iPad</a></li>
-                <li><a href="#">iPhone</a></li>
-                <li><a href="#">Watch</a></li>
-                <li><a href="#">Vision</a></li>
-                <li><a href="#">Airpods</a></li>
-                <li><a href="#">TV & Home</a></li>
-                <li><a href="#">Entertainment</a></li>
-                <li><a href="#">Accessories</a></li>
-                <li><a href="#">Support</a></li>
-            </ul>
-            <i class="fa fa-search"></i>
-            <i class="fa fa-shopping-bag"></i>
-        </nav>
-    </header>
+  <header>
+    <nav>
+      <img src="./imgs/apple-logo.svg" alt="Apple Logo" class="logo">
+      <ul id="primary-nav">
+        <li><a href="#">Store</a></li>
+        <li><a href="#">Mac</a></li>
+        <li><a href="#">iPad</a></li>
+        <li><a href="#">iPhone</a></li>
+        <li><a href="#">Watch</a></li>
+        <li><a href="#">Vision</a></li>
+        <li><a href="#">Airpods</a></li>
+        <li class="no-wrap"><a href="#">TV & Home</a></li>
+        <li><a href="#">Entertainment</a></li>
+        <li><a href="#">Accessories</a></li>
+        <li><a href="#">Support</a></li>
+      </ul>
+      <div class="icons">
+        <button aria-label="Search"><i class="fa fa-search"></i></button>
+        <button aria-label="Bag"><i class="fa fa-shopping-bag"></i></button>
+        <button class="menu-btn" type="button" aria-label="Open navigation" aria-expanded="false"
+          aria-controls="primary-nav">
+          <i class="fa fa-bars icon-bars" aria-hidden="true"></i>
+          <i class="fa fa-times icon-close" aria-hidden="true"></i>
+        </button>
+      </div>
+    </nav>
+    <div class="mobile-nav-overlay" aria-hidden="true">
+      <div class="mobile-menu" id="mobileMenu" role="dialog" aria-modal="true" aria-hidden="true">
+        <nav id="mobileNav" aria-label="Mobile Navigation"></nav>
+        <div class="mobile-icons">
+          <button type="button" aria-label="Search"><i class="fa fa-search"></i></button>
+          <button type="button" aria-label="Bag"><i class="fa fa-shopping-bag"></i></button>
+        </div>
+      </div>
+    </div>
+  </header>
 
+  <main>
     <section id="buyHero">
-        <div class="hero">
-             <div class="heroText">
-            <h1>Buy iPhone 16</h1>
-                 <p> From $699 or $29.12/mo. per month for 24 mo.months Footnote †</p>
-             </div>
+      <div class="hero">
+        <div class="heroText">
+          <h1>Buy iPhone 16</h1>
+          <p>From $699 or $29.12/mo. per month for 24 months Footnote †</p>
+        </div>
+        <menu class="tradeinOffer">
+          <li><button><span>Get $40–$670 for your trade-in.</span><i class="fa fa-chevron-right"></i></button></li>
+          <li><button><span>See how to pay monthly.</span><i class="fa fa-chevron-right"></i></button></li>
+        </menu>
+      </div>
 
-            <div class="tradeinOffer">
-                <button><span>Get $40–$670 for your trade-in.</span><i class="fa fa-chevron-right"></i> </button>
-                <button><span>See how to pay monthly.</span><i class="fa fa-chevron-right"></i> </button>
-            </div>
+      <section class="buyOptions">
+        <div class="buyCarouselContainer">
+          <button class="carouselBtn prev" id="carouselPrev" aria-label="Previous"><i
+              class="fa fa-chevron-left"></i></button>
+          <div class="buyCarouselTrack" id="carouselTrack">
+            <img src="./imgs/iphone16-all.webp" alt="iPhone 16 Gold">
+            <img src="./imgs/iphone16-blue.webp" alt="iPhone 16 Blue">
+            <img src="./imgs/iphone16-black.webp" alt="iPhone 16 Black">
+            <img src="./imgs/iphone16-green.webp" alt="iPhone 16 Green">
+            <img src="./imgs/iphone16-pink.webp" alt="iPhone 16 Pink">
+          </div>
+          <button class="carouselBtn next" id="carouselNext" aria-label="Next"><i
+              class="fa fa-chevron-right"></i></button>
         </div>
-        <div class="buyOptions">
-            <div class="buyCarousel">
-                <img src="./imgs/iphone16-all.webp" alt="iPhone 16 Gold">
-                <img src="./imgs/iphone16-blue.webp" alt="iPhone 16 Blue">
-                <img src="./imgs/iphone16-black.webp" alt="iPhone 16 Red
-                <img src="./imgs/iphone16-green.webp" alt="iPhone 16 Black">
-                <img src="./imgs/iphone16-pink.webp" alt="iPhone 16 White">
-            </div>
-            <div class="buyDetails">
-                <div class="modelBuyDetails">
-                <h3><span>Model.</span> Which is best for you?</h3>
-                <div class="modelOptions">
-                    <div class="modelOption">
-                        <div class="textWrapper">
-                            <div class="modelText">
-                                <h3>iPhone 16</h3>
-                                     <p>6.1-inch display</p>
-                                </div>
-                             <div class="modelStorage">
-                                <p>Comes with 128GB storage</p>
-                            </div>
-                        </div>
-                        <div class="modelPrice">
-                            <p>From $699 or $29.12/mo. for 24 mo.</p>
-                        </div>
-                    </div>
-                    <div class="modelOption">
-                        <div class="textWrapper">
-                            <div class="modelText">
-                                <h3>iPhone 16 Plus</h3>
-                                     <p>6.7-inch display</p>
-                                </div>
-                             <div class="modelStorage">
-                                <p>Choice of 128GB or 256GB storage</p>
-                            </div>
-                        </div>
-                        <div class="modelPrice">
-                            <p>From $799 or $33.29/mo. for 24 mo.</p>
-                        </div>
-                    </div>
-                    <div class="needHelp">
-                        <h3>Need help choosing a model?</h3>
-                        <p>Explore the differences in screen size and battery life.</p>
-                        <i class="fa fa-question-circle"></i>
-            </div>
-        </div>
+
+        <aside class="buyDetails">
+          <section class="modelBuyDetails">
+            <h3><span>Model.</span> Which is best for you?</h3>
+            <article class="modelOption">
+              <header>
+                <div class="generalDesc">
+                  <h4>iPhone 16</h4>
+                  <p>6.1-inch display</p>
                 </div>
-                <div class="colorBuyDetails">
-                    <h3><span>Finish.</span> Pick your favorite.</h3>
-                    <div class="colorOptions">
-                        <p class="colorSelected">Color -</p>
-                        <div class="colorOptionUltramarine">
-                        </div>
-                        <div class="colorOptionTeal">
-                        </div>
-                        <div class="colorOptionPink">
-                        </div>
-                        <div class="colorOptionWhite">
-                        </div>
-                        <div class="colorOptionBlack">
-                        </div>
+                <p>Comes with 128GB</p>
+              </header>
+              <p class="price">From $699 or $29.12/mo. for 24 mo.</p>
+            </article>
+
+            <article class="modelOption">
+              <header>
+                <div class="generalDesc">
+                  <h4>iPhone 16 Plus</h4>
+                  <p>6.7-inch display</p>
                 </div>
+                <p>Choice of 128GB or 256GB</p>
+              </header>
+              <p class="price">From $799 or $33.29/mo. for 24 mo.</p>
+            </article>
+
+            <div class="needHelp">
+              <div class="helpWrapper">
+                <h4>Need help choosing a model?</h4>
+                <i class="fa fa-question-circle" aria-hidden="true"></i>
+              </div>
+              <p>Explore the differences in screen size and battery life.</p>
             </div>
-                <div class="storageBuyDetails">
-                    <h3><span>Storage.</span> How much space do you need?</h3>
-                    <div class="storageOptions">
-                        <div class="storageOption">
-                            <p>128GB</p>
-                            <p>From $799 or $33.29/mo for 24 mo.</p>
-                        </div>
-                        <div class="storageOption">
-                            <p>256GB</p>
-                            <p>From $899 or $37.45/mo for 24 mo.</p>
-                        </div>
-                    </div>
-        </div>
-        </div>
-        </div>
-    </section>
+          </section>
 
-    <section id="appleFeatures">
+          <section class="colorBuyDetails">
+            <h3><span>Finish.</span> Pick your favorite.</h3>
+            <p class="colorSelected">Color -</p>
+            <ul class="colorOptions">
+              <li class="colorOption ultramarine"></li>
+              <li class="colorOption teal"></li>
+              <li class="colorOption pink"></li>
+              <li class="colorOption white"></li>
+              <li class="colorOption black"></li>
+            </ul>
+          </section>
 
-    </section>
-    <section id="ad">
-
+          <section class="storageBuyDetails">
+            <h3><span>Storage.</span> How much space do you need?</h3>
+            <ul class="storageOptions">
+              <li>
+                <p><strong>128</strong>GB</p>
+                <p class="price">From $799 or $33.29/mo for 24 mo.</p>
+              </li>
+              <li>
+                <p><strong>256</strong>GB</p>
+                <p class="price">From $899 or $37.45/mo for 24 mo.</p>
+              </li>
+            </ul>
+          </section>
+        </aside>
+      </section>
     </section>
 
     <section id="packaging">
-            <div class="containerPackaging">
-                <h2>What’s in the Box</h2>
-                <div class="boxImgs">
-                    <div class="boxImgItem">
-                        <div class="imgContainer">
-                        <img src="./imgs/iphone-16-ultramarine-witb-202409.jpg" alt="iPhone 16 in box">
-                        </div>
-                        <p>iPhone 16</p>
-                    </div>
-                    <div class="boxImgItem">
-                        <div class="imgContainer">
-                        <img src="./imgs/iphone-16-cables-witb-202409.jpg" alt="iPhone 16 in box">
-                            </div>
-                        <p>iPhone 16</p>
-                    </div>
-            </div>
-
-                <div class="enviromentalGoals">
-                    <h3>Our environmental goals.</h3>
-                    <p>As part of our efforts to reach carbon neutrality by 2030, iPhone 16 and iPhone 16 Plus do not include a power adapter or EarPods. Included in the box is a USB‑C
-                        Charge Cable that supports fast charging and is compatible with USB‑C power adapters and computer ports.
-                        We encourage you to use any compatible USB‑C power adapter. If you need a new Apple power adapter or headphones, they are available for purchase.</p>
-                </div>
-            </div>
+      <div class="containerPackaging">
+        <h2>What’s in the Box</h2>
+        <div class="boxContentWrapper">
+          <ul class="boxImgs">
+            <li>
+              <figure>
+                <img src="./imgs/iphone-16-ultramarine-witb-202409.jpg" alt="iPhone 16">
+                <figcaption>iPhone 16</figcaption>
+              </figure>
+            </li>
+            <li>
+              <figure>
+                <img src="./imgs/iphone-16-cables-witb-202409.jpg" alt="USB-C Charge Cable">
+                <figcaption>USB‑C Charge Cable</figcaption>
+              </figure>
+            </li>
+          </ul>
+        </div>
+        <div class="enviromentalGoals">
+          <h3>Our environmental goals.</h3>
+          <p>As part of our efforts to reach carbon neutrality by 2030, iPhone 16 and iPhone 16 Plus do not include a
+            power adapter or EarPods. Included in the box is a USB‑C Charge Cable that supports fast charging and is
+            compatible with USB‑C power adapters and computer ports. We encourage you to use any compatible USB‑C power
+            adapter. If you need a new Apple power adapter or headphones, they are available for purchase.</p>
+        </div>
+      </div>
     </section>
 
     <section id="personalSetup">
-        <div class="containerPersonalSetup">
-            <h2> Set up your device with one-on-one sessions with a Specialist. </h2>
-            <div class="setupImg">
-                <img src="./imgs/personal-setup-shop-shared-202511_GEO_US.png" alt="Personal Setup">
-            </div>
-            <p>When you buy directly from Apple, you can get help transferring your data and making the most of your new device with our free online Personal Setup sessions. </p>
-            <button class="setupButton"><span>Learn more about Personal Setup</span><i class="fa-solid fa-circle-plus"></i></button>
-        </div>
+      <div class="containerPersonalSetup">
+        <h2>Set up your device with one-on-one sessions with a Specialist.</h2>
+        <figure class="setupImg">
+          <img src="./imgs/personal-setup-shop-shared-202511_GEO_US.png" alt="Personal Setup">
+        </figure>
+        <p>When you buy directly from Apple, you can get help transferring your data and making the most of your new
+          device with our free online Personal Setup sessions.</p>
+        <button class="setupButton"><span>Learn more about Personal Setup</span><i
+            class="fa-solid fa-circle-plus"></i></button>
+      </div>
     </section>
 
     <section id="newFeatures">
-        div.containerNewFeatures
-            <h2>Your new iPhone comes with so much more.</h2>
-            <div class="appleTV">
-                <img src="./imgs/services-tv.jpg" alt="Apple TV Plus Logo">
-                <p>3 free months of original films and series.</p>
-            </div>
-                    <div class="appleMusic">
-                <img src="./imgs/services-music.jpg" alt="Apple TV Plus Logo">
-                <p>3 free months of all your favorite songs — all ad-free.</p>
-            </div>
-                    <div class="appleFitness">
-                <img src="./imgs/services-fitness.jpg" alt="Apple TV Plus Logo">
-                <p>3 free months of workouts, from HIIT to Meditation.</p>
-            </div>
-                    <div class="appleNews">
-                <img src="./imgs/services-news.jpg" alt="Apple TV Plus Logo">
-                <p>3 free months of top stories from leading publications.</p>
-            </div>
+      <h2>Your new iPhone comes with so much more.</h2>
+      <ul class="services">
+        <li>
+          <figure>
+            <img src="./imgs/services-tv.jpg" alt="Apple TV Plus">
+            <figcaption>3 free months of original films and series.</figcaption>
+          </figure>
+        </li>
+        <li>
+          <figure>
+            <img src="./imgs/services-music.jpg" alt="Apple Music">
+            <figcaption>3 free months of all your favorite songs — all ad-free.</figcaption>
+          </figure>
+        </li>
+        <li>
+          <figure>
+            <img src="./imgs/services-fitness.jpg" alt="Apple Fitness">
+            <figcaption>3 free months of workouts, from HIIT to Meditation.</figcaption>
+          </figure>
+        </li>
+        <li>
+          <figure>
+            <img src="./imgs/services-news.jpg" alt="Apple News">
+            <figcaption>3 free months of top stories from leading publications.</figcaption>
+          </figure>
+        </li>
+      </ul>
     </section>
 
-    <section id="rightPhone">
+    <section id="comparisoniPhones">
+      <h2>Which iPhone is right for you?</h2>
 
+      <div class="comparison">
+        <article class="comparisonItem">
+          <figure class="imgColours">
+            <img src="./imgs/iphone-17pro-compare.jpg" alt="iPhone 17 Pro">
+            <figcaption>
+              <ul class="colourDots">
+                <li class="orangeDot"></li>
+                <li class="deepBlueDot"></li>
+                <li class="silverDot"></li>
+              </ul>
+            </figcaption>
+          </figure>
+          <div class="description">
+            <h3>iPhone 17 Pro</h3>
+            <p>Innovative design for ultimate performance and battery life.</p>
+            <a href="#">From $1099</a>
+          </div>
+          <div class="specsDivider"></div>
+          <div class="specs">
+            <p class="bold">6.9″ or 6.3″</p>
+            <p>Super Retina XDR display. ProMotion technology. Always-On display. Dynamic Island.</p>
+          </div>
+          <div class="specsDivider"></div>
+        </article>
+
+        <article class="comparisonItem">
+          <figure class="imgColours">
+            <img src="./imgs/iphone-air-compare.jpg" alt="iPhone Air">
+            <figcaption>
+              <ul class="colourDots">
+                <li class="skyBlueDot"></li>
+                <li class="lightGoldDot"></li>
+                <li class="cloudWhiteDot"></li>
+                <li class="spaceBlackDot"></li>
+              </ul>
+            </figcaption>
+          </figure>
+          <div class="description">
+            <h3>iPhone Air</h3>
+            <p>The thinnest iPhone ever. With the power of pro inside</p>
+            <a href="#">From $999</a>
+          </div>
+          <div class="specsDivider"></div>
+          <div class="specs">
+            <p class="bold">6.5”</p>
+            <p>Super Retina XDR display. ProMotion technology. Always-On display. Dynamic Island.</p>
+          </div>
+          <div class="specsDivider"></div>
+        </article>
+
+        <article class="comparisonItem">
+          <figure class="imgColours">
+            <img src="./imgs/iphone-17-compare.jpg" alt="iPhone 17">
+            <figcaption>
+              <ul class="colourDots">
+                <li class="lavenderDot"></li>
+                <li class="sageDot"></li>
+                <li class="mistBlueDot"></li>
+                <li class="whiteDot"></li>
+                <li class="blackDot"></li>
+              </ul>
+            </figcaption>
+          </figure>
+          <div class="description">
+            <h3>iPhone 17</h3>
+            <p>The thinnest iPhone ever. With the power of pro inside</p>
+            <a href="#">From $799</a>
+          </div>
+          <div class="specsDivider"></div>
+          <div class="specs">
+            <p class="bold">6.3”</p>
+            <p>Super Retina XDR display. ProMotion technology. Always-On display. Dynamic Island.</p>
+          </div>
+          <div class="specsDivider"></div>
+        </article>
+
+        <article class="comparisonItem">
+          <figure class="imgColours">
+            <img src="./imgs/iphone-16e-compare.jpg" alt="iPhone 16e">
+            <figcaption>
+              <ul class="colourDots">
+                <li class="whiteDot"></li>
+                <li class="blackDot"></li>
+              </ul>
+            </figcaption>
+          </figure>
+          <div class="description">
+            <h3>iPhone 16e</h3>
+            <p>Everything you love. Including the price.</p>
+            <a href="#">From $599</a>
+          </div>
+          <div class="specsDivider"></div>
+          <div class="specs">
+            <p class="bold">6.1”</p>
+            <p>—</p>
+            <p>—</p>
+            <p>—</p>
+          </div>
+          <div class="specsDivider"></div>
+        </article>
+      </div>
+      <a href="#" class="learnMoreLink">Compare all iPhone models<i class="fa fa-chevron-right"></i></a>
     </section>
 
-<section id="faq">
-    <div class="faqDropdown">
-        <div class="faqWrapper">
-    <h2>Frequently Asked Questions</h2>
-        <i class="fa fa-chevron-down"></i>
+    <section id="faq">
+      <div class="faqDivider"></div>
+      <details class="faqRoot">
+        <summary class="faqHeader" role="button" aria-controls="faq-list" aria-expanded="true">
+          <h2>Frequently Asked Questions</h2>
+          <i class="fa fa-chevron-down chev" aria-hidden="true"></i>
+        </summary>
+        <div id="faq-list" class="faqList" aria-live="polite">
+          <div class="faqDivider"></div>
+          <details class="faqItem">
+            <summary>
+              <span>How long does shipping take?</span>
+              <i class="fa fa-chevron-down chevIn" aria-hidden="true"></i>
+            </summary>
+            <p>Standard shipping typically takes 3–5 business days. Expedited options are available for an additional
+              fee.</p>
+          </details>
+          <div class="faqDivider"></div>
+          <details class="faqItem">
+            <summary>
+              <span>How does trade‑in work?</span>
+              <i class="fa fa-chevron-down chevIn" aria-hidden="true"></i>
+            </summary>
+            <p>Turn in your old device in acceptable condition and receive an estimated trade‑in value that can be
+              applied toward a new purchase.</p>
+          </details>
+          <div class="faqDivider"></div>
+          <details class="faqItem">
+            <summary>
+              <span>Are financing plans available?</span>
+              <i class="fa fa-chevron-down chevIn" aria-hidden="true"></i>
+            </summary>
+            <p>Yes. Monthly payment plans are offered through approved financing partners.</p>
+          </details>
+          <div class="faqDivider"></div>
+          <details class="faqItem">
+            <summary>
+              <span>What warranty comes with the device?</span>
+              <i class="fa fa-chevron-down chevIn" aria-hidden="true"></i>
+            </summary>
+            <p>The standard warranty covers manufacturing defects for 12 months; extended coverage plans are available.
+            </p>
+          </details>
+          <div class="faqDivider"></div>
+          <details class="faqItem">
+            <summary>
+              <span>What is the return policy?</span>
+              <i class="fa fa-chevron-down chevIn" aria-hidden="true"></i>
+            </summary>
+            <p>Returns are accepted within 14 days of delivery if the product is undamaged and in its original
+              packaging.</p>
+          </details>
+          <div class="faqDivider"></div>
+          <details class="faqItem">
+            <summary>
+              <span>Which colors and storage options are available?</span>
+              <i class="fa fa-chevron-down chevIn" aria-hidden="true"></i>
+            </summary>
+            <p>Available finishes and capacities vary by model. See the product selection area for current options.</p>
+          </details>
+          <div class="faqDivider"></div>
+          <details class="faqItem">
+            <summary>
+              <span>How do preorders work?</span>
+              <i class="fa fa-chevron-down chevIn" aria-hidden="true"></i>
+            </summary>
+            <p>Preorders open on the announced date; checkout and reservation are processed on the product page at that
+              time.</p>
+          </details>
+        </div>
+      </details>
+    </section>
+  </main>
+
+  <footer>
+    <div class="footerDivider"></div>
+    <div class="containerFooter">
+      <div class="copyLinks">
+        <p>Copyright © 2025 Apple Inc. All rights reserved.</p>
+        <ul class="footerLinks">
+          <li><a href="#">Privacy Policy</a></li>
+          <li><a href="#">Terms of Use</a></li>
+          <li><a href="#">Sales and Refunds</a></li>
+          <li><a href="#">Legal</a></li>
+          <li><a href="#">Site Map</a></li>
+        </ul>
+      </div>
+      <a class="location">United States</a>
     </div>
-            <details class="faqItem">
-      <summary>How long does shipping take?</summary>
-      <p>Standard shipping typically takes 3–5 business days. Expedited options are available for an additional fee.</p>
-    </details>
-
-    <details class="faqItem">
-      <summary>How does trade‑in work?</summary>
-      <p>Turn in your old device in acceptable condition and receive an estimated trade‑in value that can be applied toward a new purchase.</p>
-    </details>
-
-    <details class="faqItem">
-      <summary>Are financing plans available?</summary>
-      <p>Yes. Monthly payment plans are offered through approved financing partners.</p>
-    </details>
-
-    <details class="faqItem">
-      <summary>What warranty comes with the device?</summary>
-      <p>The standard warranty covers manufacturing defects for 12 months; extended coverage plans are available.</p>
-    </details>
-
-    <details class="faqItem">
-      <summary>What is the return policy?</summary>
-      <p>Returns are accepted within 14 days of delivery if the product is undamaged and in its original packaging.</p>
-    </details>
-
-    <details class="faqItem">
-      <summary>Which colors and storage options are available?</summary>
-      <p>Available finishes and capacities vary by model. See the product selection area for current options.</p>
-    </details>
-
-    <details class="faqItem">
-      <summary>How do preorders work?</summary>
-      <p>Preorders open on the announced date; checkout and reservation are processed on the product page at that time.</p>
-    </details>
-    </div>
-
-</section>
-
-    <footer>
-        <div class="containerFooter">
-            <p>More ways to shop: Find an Apple Store or other retailer near you. Or call 1‑800‑MY‑APPLE.</p>
-            <div class="footerDivider"></div>
-            <div class="footerCopyright">
-            <h3>Copyright © 2025 Apple Inc. All rights reserved. </h3>
-            <div class="footerLinks">
-                <a href="#">Privacy Policy</a>
-                <a href="#">Terms of Use</a>
-                <a href="#">Sales and Refunds</a>
-                <a href="#">Legal</a>
-                <a href="#">Site Map</a>
-            </div>
-                <div class="location">
-                    <p>United States</p>
-                </div>
-                </div>
-            </div>
-    </footer>
+  </footer>
+  <script src="./scripts/nav.js"></script>
+  <script src="./scripts/carousel.js"></script>
+  <script src="./scripts/buyOptions.js"></script>
 </body>
+
 </html>
+
+<!-- Využit copilot & chatgpt pro organizaci a tvorbu kódu https://chatgpt.com/share/69584d40-2b08-800b-8ceb-c127259fc00e -->
